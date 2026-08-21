@@ -5,3 +5,4 @@ tensorflow
 pillow
 numpy
 python-dotenv
+matplotlib
