@@ -37,6 +37,12 @@ def get_recommendation(class_name):
     else:
         key = str(class_name).lower().strip().replace(" ", "_")
 
+    alias_map = {
+        "normal": "healthy",
+        "blast": "leaf_blast"
+    }
+    key = alias_map.get(key, key)
+
     disease = diseases.get(key)
 
     if not disease:
