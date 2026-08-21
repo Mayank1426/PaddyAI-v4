@@ -17,26 +17,25 @@
         "management": [
             "Maintain balanced fertilizer application",
             "Avoid unnecessary injury to plants",
-            "Monitor the field regularly for early symptoms",
-            "Use recommended disease management practices after expert advice"
+            "Monitor the field regularly",
+            "Follow recommended disease management practices"
         ]
     },
 
     "brown_spot": {
         "name": "Brown Spot",
-        "cause": "Caused by Bipolaris oryzae, a fungal pathogen that is often associated with nutrient-stressed rice plants.",
+        "cause": "Caused by Bipolaris oryzae, a fungal pathogen.",
         "symptoms": [
             "Oval or circular brown spots on leaves",
             "Brown lesions may have a yellow halo",
-            "Severe infection can cause extensive leaf drying",
+            "Severe infection can cause leaf drying",
             "Discolored or spotted grains may occur"
         ],
         "prevention": [
             "Use clean and certified seeds",
             "Maintain balanced soil fertility",
             "Provide adequate potassium and micronutrients such as zinc",
-            "Maintain good field sanitation",
-            "Avoid prolonged nutrient deficiency"
+            "Maintain good field sanitation"
         ],
         "management": [
             "Improve soil fertility and plant nutrition",
@@ -59,8 +58,7 @@
             "Continue balanced NPK fertilization",
             "Use healthy and certified seeds",
             "Maintain proper irrigation and drainage",
-            "Regularly monitor the crop for early disease symptoms",
-            "Maintain proper weed and field management"
+            "Regularly monitor the crop"
         ],
         "management": [
             "Continue regular field monitoring",
@@ -82,8 +80,7 @@
             "Continue balanced NPK fertilization",
             "Use healthy and certified seeds",
             "Maintain proper irrigation and drainage",
-            "Regularly monitor the crop for early disease symptoms",
-            "Maintain proper weed and field management"
+            "Regularly monitor the crop"
         ],
         "management": [
             "Continue regular field monitoring",
@@ -105,14 +102,12 @@
             "Use resistant rice varieties where available",
             "Avoid excessive nitrogen fertilizer",
             "Maintain proper plant spacing",
-            "Maintain good field sanitation",
-            "Control weeds that may harbor the pathogen"
+            "Maintain good field sanitation"
         ],
         "management": [
             "Monitor the crop regularly for early symptoms",
             "Maintain balanced nitrogen application",
             "Use recommended fungicides according to local agricultural guidance",
-            "Follow the recommended dosage and application timing",
             "Consult a local agricultural expert for severe infection"
         ]
     },
@@ -130,21 +125,19 @@
             "Use resistant rice varieties where available",
             "Avoid excessive nitrogen fertilizer",
             "Maintain proper plant spacing",
-            "Maintain good field sanitation",
-            "Control weeds that may harbor the pathogen"
+            "Maintain good field sanitation"
         ],
         "management": [
             "Monitor the crop regularly for early symptoms",
             "Maintain balanced nitrogen application",
             "Use recommended fungicides according to local agricultural guidance",
-            "Follow the recommended dosage and application timing",
             "Consult a local agricultural expert for severe infection"
         ]
     },
 
     "leaf_scald": {
         "name": "Leaf Scald",
-        "cause": "Caused by the fungus Microdochium oryzae, formerly known as Rhynchosporium oryzae.",
+        "cause": "Caused by the fungus Microdochium oryzae.",
         "symptoms": [
             "Large irregular lesions on rice leaves",
             "Lesions often begin near the leaf tip or margins",
@@ -155,13 +148,12 @@
             "Use healthy and disease-free seeds",
             "Maintain proper plant spacing",
             "Avoid excessive nitrogen fertilization",
-            "Maintain good field sanitation",
-            "Remove heavily infected plant debris where practical"
+            "Maintain good field sanitation"
         ],
         "management": [
             "Monitor the crop regularly",
             "Maintain balanced fertilizer application",
-            "Avoid excessive moisture and improve field drainage where required",
+            "Maintain proper field drainage",
             "Use recommended fungicides when necessary under expert guidance"
         ]
     },
@@ -179,55 +171,13 @@
             "Use healthy and certified seeds",
             "Maintain balanced fertilizer application",
             "Avoid excessive nitrogen fertilization",
-            "Maintain proper field sanitation",
-            "Use resistant or tolerant varieties where available"
+            "Maintain proper field sanitation"
         ],
         "management": [
             "Monitor the crop regularly",
             "Maintain balanced plant nutrition",
-            "Remove or manage infected crop residues where practical",
-            "Use recommended fungicides when disease severity warrants treatment",
-            "Consult an agricultural expert for appropriate fungicide selection and dosage"
-        ]
-    },
-
-    "bacterial_leaf_streak": {
-        "name": "Bacterial Leaf Streak",
-        "cause": "Caused by Xanthomonas oryzae pv. oryzicola bacteria.",
-        "symptoms": [
-            "Narrow, translucent, water-soaked streaks between leaf veins",
-            "Streaks turn yellowish to brownish as infection progresses",
-            "Small yellow bacterial droplets may form on streaks in high humidity"
-        ],
-        "prevention": [
-            "Use disease-free certified seeds",
-            "Avoid excessive nitrogen application",
-            "Maintain proper field drainage and plant spacing"
-        ],
-        "management": [
-            "Apply balanced fertilizers",
-            "Avoid plant damage during weeding or field operations",
-            "Monitor field regularly and consult extension services for bactericide recommendations"
-        ]
-    },
-
-    "tungro": {
-        "name": "Rice Tungro Disease",
-        "cause": "Caused by a combination of Rice Tungro Bacilliform Virus (RTBV) and Rice Tungro Spherical Virus (RTSV), transmitted by green leafhoppers.",
-        "symptoms": [
-            "Stunted plant growth and reduced tillering",
-            "Yellow or orange-yellow discoloration of leaves starting from tips",
-            "Delayed flowering and small, unfilled panicles"
-        ],
-        "prevention": [
-            "Use resistant rice varieties",
-            "Practice synchronous planting within the farming area",
-            "Control green leafhopper vectors in early growth stages"
-        ],
-        "management": [
-            "Remove and destroy infected stubble and plant debris",
-            "Apply vector control measures early if leafhopper populations rise",
-            "Seek agricultural expert assistance for community pest management"
+            "Manage infected crop residues",
+            "Use recommended fungicides when necessary under expert guidance"
         ]
     }
 }
