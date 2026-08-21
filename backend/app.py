@@ -208,9 +208,14 @@ def predict():
         except Exception as db_err:
             print(f"Error saving to database: {db_err}")
 
-        image_url = f"{request.host_url.rstrip('/')}/uploads/{filename}"
+        base_url = request.host_url.rstrip('/')
+        if request.headers.get("X-Forwarded-Proto") == "https" or request.is_secure:
+            if base_url.startswith("http://"):
+                base_url = "https://" + base_url[7:]
+
+        image_url = f"{base_url}/uploads/{filename}"
         heatmap_filename = prediction_res.get("heatmap_filename", f"heatmap_{filename}")
-        heatmap_url = f"{request.host_url.rstrip('/')}/uploads/{heatmap_filename}"
+        heatmap_url = f"{base_url}/uploads/{heatmap_filename}"
 
         return jsonify({
             "success": True,
