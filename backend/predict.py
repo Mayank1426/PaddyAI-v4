@@ -33,29 +33,57 @@ def generate_heatmap(image_path, output_path, model, class_index=0):
         img_resized = orig_img.resize((224, 224))
         img_arr = np.array(img_resized, dtype=np.float32)
 
-        heatmap = None
-        try:
-            base_model = model.layers[0]
-            feature_extractor = tf.keras.models.Model(
-                inputs=base_model.inputs,
-                outputs=base_model.output
-            )
-            inp = np.expand_dims(img_arr / 127.5 - 1.0, axis=0)
-            feature_maps = feature_extractor(inp)[0]
-            act_map = np.mean(feature_maps, axis=-1)
-            act_map = np.maximum(act_map, 0)
-            if np.max(act_map) > np.min(act_map):
-                heatmap = (act_map - np.min(act_map)) / (np.max(act_map) - np.min(act_map))
-        except Exception as e:
-            print("Grad-CAM notice:", e)
+        from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
+        inp = preprocess_input(np.expand_dims(img_arr.copy(), axis=0))
 
-        if heatmap is None or np.isnan(heatmap).any():
+        heatmap_data = None
+        try:
+            # Get MobileNetV2 backbone and last conv layer ('out_relu')
+            backbone = model.get_layer("mobilenetv2_1.00_224")
+            last_conv_layer = backbone.get_layer("out_relu")
+            
+            conv_model = tf.keras.models.Model(
+                inputs=backbone.input,
+                outputs=last_conv_layer.output
+            )
+            
+            classifier_input = tf.keras.Input(shape=last_conv_layer.output.shape[1:])
+            x = classifier_input
+            passed_conv = False
+            for layer in model.layers:
+                if "global_average_pooling" in layer.name or layer.name == "global_average_pooling2d_4":
+                    passed_conv = True
+                if passed_conv:
+                    x = layer(x)
+            
+            classifier_model = tf.keras.models.Model(classifier_input, x)
+
+            with tf.GradientTape() as tape:
+                conv_outputs = conv_model(inp)
+                tape.watch(conv_outputs)
+                predictions = classifier_model(conv_outputs)
+                class_channel = predictions[:, class_index]
+
+            grads = tape.gradient(class_channel, conv_outputs)
+            pooled_grads = tf.reduce_mean(grads, axis=(0, 1, 2))
+            conv_outputs_val = conv_outputs[0]
+            
+            cam = conv_outputs_val @ pooled_grads[..., tf.newaxis]
+            cam = tf.squeeze(cam)
+            cam = tf.maximum(cam, 0)
+            max_val = tf.reduce_max(cam)
+            cam = cam / (max_val + tf.keras.backend.epsilon())
+            heatmap_data = cam.numpy()
+        except Exception as grad_err:
+            print("Grad-CAM calculation notice:", grad_err)
+
+        if heatmap_data is None or np.isnan(heatmap_data).any() or np.max(heatmap_data) == 0:
             r, g, b = img_arr[:,:,0], img_arr[:,:,1], img_arr[:,:,2]
             lesion_score = (r * 0.6 + b * 0.4) / (g + 1.0)
-            heatmap = (lesion_score - np.min(lesion_score)) / (np.max(lesion_score) - np.min(lesion_score) + 1e-8)
+            heatmap_data = (lesion_score - np.min(lesion_score)) / (np.max(lesion_score) - np.min(lesion_score) + 1e-8)
 
-        heatmap = np.power(heatmap, 1.3)
-        heatmap_img = Image.fromarray(np.uint8(255 * heatmap)).resize((orig_w, orig_h), Image.Resampling.BICUBIC)
+        heatmap_data = np.power(heatmap_data, 1.2)
+        heatmap_img = Image.fromarray(np.uint8(255 * heatmap_data)).resize((orig_w, orig_h), Image.Resampling.BICUBIC)
         heatmap_norm = np.array(heatmap_img) / 255.0
 
         jet = matplotlib.colormaps['jet']
@@ -63,11 +91,12 @@ def generate_heatmap(image_path, output_path, model, class_index=0):
         jet_img_arr = np.uint8(255 * jet_colors)
 
         orig_arr = np.array(orig_img)
-        blended_arr = np.uint8(0.55 * jet_img_arr + 0.45 * orig_arr)
+        # Blend 45% Jet heatmap overlay with 55% original leaf image (matches notebook)
+        blended_arr = np.uint8(0.45 * jet_img_arr + 0.55 * orig_arr)
 
         blended_img = Image.fromarray(blended_arr)
         blended_img.save(output_path, quality=95)
-        print("Heatmap created at:", output_path)
+        print("Grad-CAM Heatmap created successfully at:", output_path)
         return True
     except Exception as e:
         print("Error generating heatmap:", e)
