@@ -16,14 +16,14 @@ MODEL_PATH = os.path.join(
 # Load trained Keras model for inference
 model = tf.keras.models.load_model(MODEL_PATH, compile=False)
 
-# Supported Paddy Disease Classes (6 output units)
+# Supported Paddy Disease Classes (6 notebook output units)
 CLASS_NAMES = [
     "bacterial_leaf_blight",
-    "blast",
     "brown_spot",
-    "normal",
-    "bacterial_leaf_streak",
-    "tungro"
+    "healthy",
+    "leaf_blast",
+    "leaf_scald",
+    "narrow_brown_spot"
 ]
 
 def generate_heatmap(image_path, output_path, model, class_index=0):
