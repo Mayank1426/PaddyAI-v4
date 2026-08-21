@@ -2,7 +2,6 @@ Flask
 flask-cors
 gunicorn
 tensorflow
-tf-keras
 pillow
 numpy
 python-dotenv
