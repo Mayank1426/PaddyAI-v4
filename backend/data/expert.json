@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200001",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 2,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200002",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 3,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200003",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 4,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200004",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 5,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200005",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 6,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200006",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 7,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200007",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 8,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200008",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 9,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200009",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 10,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200010",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 11,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200011",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 12,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200012",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 13,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200013",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 14,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200014",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 15,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200015",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 16,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200016",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 17,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200017",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 18,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200018",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 19,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200019",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 20,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200020",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 21,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200021",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 22,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200022",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 23,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200023",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 24,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200024",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 25,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200025",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 26,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200026",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 27,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200027",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 28,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200028",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 29,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200029",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 30,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200030",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 31,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200031",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 32,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200032",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 33,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200033",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 34,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200034",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 35,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200035",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 36,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200036",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 37,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200037",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 38,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200038",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 39,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200039",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 40,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200040",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 41,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200041",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 42,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200042",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 43,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200043",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 44,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200044",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 45,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200045",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 46,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200046",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 47,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200047",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 48,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200048",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 49,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200049",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 50,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200050",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 51,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200051",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 52,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200052",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 53,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200053",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 54,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200054",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 55,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200055",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 56,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200056",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 57,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200057",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 58,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200058",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 59,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200059",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 60,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200060",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 61,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200061",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 62,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200062",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 63,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200063",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 64,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200064",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 65,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200065",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 66,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200066",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 67,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200067",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 68,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200068",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 69,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200069",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 70,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200070",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 71,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200071",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 72,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200072",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 73,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200073",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 74,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200074",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 75,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200075",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 76,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200076",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 77,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200077",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 78,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200078",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 79,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200079",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 80,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200080",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 81,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200081",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 82,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200082",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 83,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200083",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 84,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200084",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 85,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200085",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 86,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200086",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 87,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200087",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 88,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200088",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 89,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200089",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 90,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200090",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 91,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200091",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 92,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200092",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 93,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200093",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 94,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200094",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 95,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200095",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 96,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200096",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 97,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200097",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 98,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200098",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 99,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200099",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 100,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200100",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 101,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200101",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 102,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200102",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 103,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200103",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 104,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200104",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 105,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200105",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 106,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200106",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 107,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200107",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 108,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200108",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 109,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200109",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 110,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200110",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 111,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200111",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 112,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200112",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 113,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200113",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 114,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200114",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 115,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200115",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 116,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200116",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 117,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200117",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 118,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200118",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 119,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200119",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 120,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200120",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 121,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200121",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 122,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200122",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 123,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200123",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 124,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200124",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 125,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200125",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 126,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200126",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 127,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200127",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 128,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200128",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 129,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200129",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 130,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200130",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 131,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200131",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 132,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200132",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 133,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200133",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 134,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200134",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 135,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200135",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 136,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200136",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 137,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200137",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 138,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200138",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 139,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200139",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 140,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200140",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 141,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200141",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 142,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200142",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 143,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200143",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 144,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200144",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 145,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200145",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 146,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200146",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 147,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200147",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 148,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200148",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 149,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200149",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 150,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200150",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 151,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200151",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 152,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200152",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 153,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200153",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 154,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200154",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 155,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200155",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 156,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200156",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 157,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200157",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 158,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200158",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 159,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200159",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 160,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200160",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 161,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200161",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 162,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200162",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 163,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200163",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 164,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200164",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 165,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200165",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 166,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200166",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 167,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200167",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 168,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200168",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 169,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200169",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 170,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200170",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 171,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200171",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 172,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200172",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 173,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200173",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 174,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200174",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 175,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200175",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 176,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200176",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 177,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200177",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 178,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200178",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 179,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200179",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 180,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200180",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 181,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200181",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 182,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200182",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 183,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200183",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 184,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200184",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 185,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200185",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 186,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200186",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 187,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200187",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 188,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200188",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 189,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200189",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 190,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200190",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 191,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200191",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 192,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200192",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 193,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200193",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 194,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200194",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 195,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200195",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 196,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200196",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 197,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200197",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 198,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200198",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 199,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200199",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 200,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200200",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 201,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200201",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 202,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200202",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 203,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200203",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 204,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200204",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 205,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200205",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 206,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200206",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 207,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200207",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 208,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200208",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 209,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200209",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 210,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200210",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 211,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200211",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 212,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200212",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 213,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200213",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 214,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200214",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 215,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200215",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 216,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200216",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 217,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200217",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 218,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200218",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 219,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200219",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 220,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200220",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 221,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200221",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 222,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200222",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 223,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200223",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 224,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200224",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 225,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200225",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 226,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200226",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 227,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200227",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 228,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200228",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 229,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200229",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 230,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200230",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 231,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200231",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 232,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200232",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 233,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200233",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 234,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200234",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 235,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200235",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 236,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200236",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 237,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200237",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 238,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200238",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 239,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200239",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 240,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200240",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 241,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200241",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 242,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200242",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 243,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200243",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 244,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200244",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 245,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200245",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 246,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200246",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 247,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200247",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 248,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200248",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 249,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200249",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 250,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200250",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 251,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200251",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 252,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200252",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 253,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200253",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 254,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200254",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 255,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200255",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 256,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200256",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 257,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200257",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 258,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200258",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 259,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200259",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 260,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200260",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 261,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200261",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 262,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200262",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 263,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200263",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 264,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200264",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 265,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200265",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 266,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200266",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 267,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200267",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 268,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200268",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 269,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200269",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 270,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200270",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 271,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200271",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 272,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200272",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 273,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200273",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 274,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200274",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 275,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200275",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 276,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200276",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 277,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200277",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 278,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200278",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 279,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200279",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 280,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200280",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 281,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200281",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 282,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200282",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 283,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200283",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 284,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200284",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 285,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200285",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 286,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200286",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 287,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200287",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 288,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200288",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 289,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200289",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 290,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200290",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 291,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200291",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 292,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200292",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 293,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200293",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 294,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200294",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 295,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200295",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 296,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200296",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 297,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200297",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 298,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200298",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 299,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200299",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 300,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200300",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 301,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200301",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 302,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200302",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 303,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200303",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 304,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200304",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 305,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200305",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 306,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200306",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 307,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200307",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 308,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200308",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 309,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200309",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 310,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200310",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 311,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200311",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 312,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200312",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 313,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200313",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 314,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200314",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 315,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200315",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 316,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200316",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 317,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200317",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 318,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200318",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 319,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200319",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 320,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200320",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 321,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200321",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 322,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200322",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 323,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200323",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 324,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200324",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 325,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200325",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 326,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200326",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 327,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200327",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 328,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200328",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 329,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200329",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 330,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200330",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 331,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200331",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 332,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200332",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 333,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200333",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 334,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200334",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 335,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200335",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 336,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200336",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 337,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200337",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 338,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200338",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 339,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200339",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 340,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200340",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 341,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200341",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 342,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200342",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 343,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200343",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 344,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200344",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 345,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200345",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 346,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200346",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 347,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200347",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 348,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200348",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 349,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200349",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 350,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200350",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 351,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200351",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 352,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200352",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 353,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200353",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 354,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200354",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 355,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200355",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 356,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200356",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 357,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200357",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 358,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200358",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 359,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200359",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 360,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200360",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 361,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200361",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 362,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200362",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 363,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200363",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 364,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200364",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 365,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200365",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 366,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200366",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 367,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200367",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 368,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200368",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 369,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200369",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 370,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200370",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 371,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200371",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 372,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200372",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 373,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200373",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 374,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200374",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 375,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200375",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 376,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200376",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 377,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200377",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 378,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200378",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 379,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200379",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 380,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200380",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 381,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200381",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 382,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200382",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 383,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200383",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 384,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200384",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 385,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200385",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 386,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200386",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 387,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200387",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 388,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200388",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 389,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200389",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 390,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200390",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 391,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200391",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 392,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200392",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 393,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200393",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 394,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200394",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 395,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200395",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 396,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200396",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 397,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200397",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 398,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200398",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 399,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200399",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 400,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200400",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 401,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200401",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 402,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200402",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 403,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200403",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 404,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200404",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 405,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200405",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 406,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200406",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 407,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200407",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 408,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200408",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 409,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200409",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 410,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200410",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 411,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200411",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 412,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200412",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 413,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200413",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 414,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200414",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 415,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200415",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 416,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200416",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 417,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200417",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 418,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200418",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 419,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200419",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 420,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200420",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 421,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200421",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 422,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200422",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 423,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200423",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 424,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200424",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 425,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200425",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 426,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200426",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 427,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200427",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 428,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200428",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 429,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200429",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 430,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200430",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 431,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200431",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 432,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200432",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 433,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200433",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 434,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200434",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 435,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200435",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 436,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200436",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 437,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200437",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 438,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200438",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 439,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200439",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 440,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200440",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 441,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200441",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 442,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200442",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 443,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200443",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 444,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200444",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 445,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200445",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 446,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200446",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 447,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200447",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 448,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200448",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 449,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200449",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 450,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200450",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 451,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200451",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 452,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200452",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 453,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200453",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 454,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200454",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 455,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200455",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 456,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200456",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 457,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200457",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 458,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200458",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 459,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200459",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 460,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200460",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 461,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200461",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 462,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200462",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 463,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200463",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 464,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200464",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 465,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200465",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 466,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200466",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 467,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200467",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 468,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200468",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 469,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200469",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 470,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200470",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 471,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200471",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 472,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200472",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 473,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200473",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 474,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200474",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 475,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200475",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 476,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200476",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 477,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200477",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 478,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200478",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 479,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200479",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 480,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200480",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 481,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200481",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 482,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200482",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 483,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200483",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 484,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200484",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 485,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200485",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 486,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200486",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 487,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200487",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 488,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200488",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 489,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200489",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 490,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200490",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 491,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200491",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 492,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200492",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 493,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200493",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 494,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200494",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 495,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200495",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 496,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200496",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 497,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200497",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 498,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200498",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 499,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200499",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 500,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200500",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 501,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200501",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 502,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200502",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 503,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200503",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 504,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200504",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 505,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200505",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 506,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200506",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 507,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200507",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 508,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200508",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 509,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200509",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 510,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200510",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 511,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200511",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 512,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200512",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 513,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200513",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 514,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200514",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 515,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200515",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 516,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200516",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 517,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200517",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 518,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200518",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 519,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200519",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 520,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200520",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 521,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200521",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 522,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200522",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 523,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200523",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 524,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200524",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 525,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200525",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 526,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200526",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 527,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200527",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 528,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200528",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 529,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200529",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 530,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200530",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 531,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200531",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 532,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200532",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 533,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200533",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 534,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200534",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 535,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200535",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 536,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200536",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 537,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200537",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 538,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200538",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 539,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200539",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 540,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200540",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 541,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200541",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 542,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200542",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 543,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200543",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 544,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200544",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 545,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200545",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 546,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200546",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 547,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200547",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 548,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200548",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 549,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200549",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 550,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200550",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 551,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200551",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 552,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200552",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 553,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200553",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 554,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200554",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 555,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200555",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 556,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200556",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 557,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200557",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 558,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200558",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 559,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200559",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 560,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200560",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 561,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200561",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 562,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200562",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 563,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200563",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 564,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200564",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 565,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200565",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 566,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200566",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 567,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200567",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 568,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200568",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 569,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200569",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 570,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200570",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 571,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200571",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 572,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200572",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 573,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200573",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 574,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200574",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 575,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200575",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 576,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200576",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 577,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200577",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 578,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200578",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 579,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200579",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 580,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200580",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 581,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200581",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 582,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200582",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 583,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200583",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 584,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200584",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 585,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200585",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 586,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200586",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 587,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200587",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 588,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200588",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 589,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200589",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 590,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200590",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 591,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200591",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 592,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200592",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 593,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200593",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 594,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200594",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 595,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200595",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 596,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200596",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 597,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200597",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 598,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200598",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 599,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200599",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 600,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200600",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 601,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200601",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 602,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200602",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 603,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200603",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 604,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200604",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 605,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200605",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 606,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200606",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 607,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200607",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 608,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200608",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 609,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200609",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 610,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200610",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 611,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200611",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 612,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200612",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 613,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200613",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 614,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200614",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 615,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200615",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 616,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200616",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 617,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200617",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 618,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200618",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 619,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200619",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 620,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200620",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 621,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200621",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 622,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200622",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 623,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200623",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 624,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200624",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 625,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200625",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 626,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200626",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 627,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200627",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 628,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200628",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 629,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200629",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 630,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200630",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 631,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200631",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 632,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200632",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 633,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200633",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 634,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200634",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 635,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200635",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 636,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200636",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 637,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200637",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 638,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200638",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 639,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200639",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 640,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200640",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 641,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200641",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 642,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200642",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 643,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200643",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 644,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200644",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 645,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200645",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 646,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200646",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 647,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200647",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 648,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200648",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 649,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200649",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 650,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200650",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 651,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200651",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 652,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200652",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 653,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200653",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 654,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200654",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 655,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200655",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 656,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200656",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 657,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200657",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 658,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200658",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 659,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200659",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 660,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200660",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 661,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200661",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 662,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200662",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 663,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200663",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 664,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200664",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 665,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200665",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 666,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200666",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 667,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200667",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 668,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200668",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 669,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200669",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 670,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200670",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 671,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200671",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 672,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200672",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 673,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200673",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 674,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200674",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 675,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200675",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 676,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200676",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 677,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200677",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 678,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200678",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 679,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200679",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 680,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200680",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 681,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200681",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 682,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200682",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 683,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200683",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 684,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200684",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 685,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200685",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 686,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200686",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 687,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200687",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 688,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200688",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 689,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200689",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 690,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200690",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 691,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200691",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 692,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200692",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 693,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200693",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 694,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200694",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 695,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200695",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 696,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200696",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 697,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200697",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 698,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200698",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 699,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200699",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 700,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200700",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 701,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200701",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 702,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200702",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 703,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200703",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 704,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200704",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 705,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200705",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 706,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200706",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 707,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200707",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 708,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200708",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 709,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200709",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 710,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200710",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 711,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200711",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 712,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200712",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 713,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200713",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 714,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200714",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 715,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200715",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 716,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200716",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 717,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200717",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 718,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200718",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 719,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200719",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 720,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200720",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 721,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200721",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 722,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200722",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 723,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200723",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 724,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200724",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 725,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200725",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 726,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200726",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 727,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200727",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 728,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200728",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 729,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200729",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 730,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200730",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 731,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200731",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 732,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200732",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 733,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200733",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 734,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200734",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 735,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200735",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 736,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200736",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 737,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200737",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 738,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200738",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 739,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200739",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 740,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200740",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 741,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200741",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 742,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200742",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 743,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200743",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 744,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200744",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 745,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200745",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 746,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200746",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 747,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200747",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 748,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200748",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 749,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200749",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 750,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200750",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 751,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200751",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 752,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200752",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 753,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200753",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 754,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200754",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 755,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200755",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 756,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200756",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 757,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200757",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 758,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200758",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 759,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200759",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 760,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200760",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 761,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200761",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 762,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200762",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 763,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200763",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 764,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200764",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 765,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200765",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 766,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200766",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 767,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200767",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 768,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200768",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 769,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200769",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 770,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200770",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 771,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200771",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 772,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200772",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 773,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200773",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 774,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200774",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 775,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200775",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 776,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200776",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 777,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200777",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 778,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200778",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 779,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200779",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 780,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200780",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 781,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200781",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 782,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200782",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 783,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200783",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 784,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200784",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 785,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200785",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 786,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200786",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 787,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200787",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 788,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200788",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 789,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200789",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 790,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200790",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 791,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200791",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 792,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200792",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 793,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200793",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 794,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200794",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 795,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200795",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 796,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200796",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 797,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200797",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 798,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200798",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 799,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200799",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 800,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200800",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 801,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200801",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 802,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200802",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 803,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200803",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 804,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200804",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 805,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200805",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 806,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200806",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 807,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200807",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 808,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200808",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 809,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200809",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 810,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200810",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 811,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200811",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 812,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200812",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 813,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200813",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 814,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200814",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 815,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200815",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 816,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200816",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 817,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200817",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 818,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200818",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 819,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200819",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 820,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200820",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 821,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200821",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 822,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200822",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 823,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200823",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 824,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200824",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 825,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200825",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 826,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200826",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 827,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200827",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 828,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200828",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 829,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200829",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 830,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200830",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 831,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200831",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 832,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200832",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 833,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200833",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 834,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200834",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 835,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200835",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 836,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200836",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 837,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200837",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 838,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200838",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 839,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200839",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 840,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200840",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 841,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200841",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 842,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200842",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 843,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200843",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 844,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200844",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 845,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200845",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 846,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200846",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 847,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200847",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 848,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200848",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 849,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200849",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 850,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200850",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 851,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200851",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 852,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200852",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 853,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200853",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 854,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200854",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 855,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200855",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 856,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200856",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 857,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200857",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 858,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200858",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 859,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200859",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 860,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200860",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 861,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200861",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 862,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200862",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 863,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200863",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 864,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200864",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 865,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200865",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 866,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200866",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 867,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200867",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 868,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200868",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 869,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200869",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 870,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200870",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 871,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200871",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 872,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200872",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 873,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200873",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 874,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200874",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 875,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200875",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 876,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200876",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 877,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200877",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 878,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200878",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 879,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200879",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 880,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200880",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 881,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200881",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 882,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200882",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 883,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200883",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 884,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200884",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 885,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200885",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 886,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200886",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 887,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200887",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 888,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200888",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 889,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200889",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 890,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200890",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 891,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200891",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 892,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200892",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 893,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200893",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 894,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200894",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 895,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200895",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 896,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200896",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 897,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200897",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 898,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200898",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 899,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200899",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 900,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200900",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 901,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200901",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 902,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200902",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 903,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200903",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 904,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200904",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 905,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200905",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 906,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200906",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 907,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200907",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 908,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200908",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 909,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200909",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 910,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200910",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 911,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200911",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 912,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200912",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 913,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200913",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 914,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200914",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 915,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200915",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 916,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200916",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 917,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200917",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 918,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200918",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 919,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200919",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 920,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200920",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 921,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200921",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 922,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200922",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 923,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200923",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 924,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200924",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 925,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200925",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 926,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200926",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 927,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200927",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 928,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200928",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 929,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200929",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 930,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200930",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 931,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200931",
+    "district": "Bastar",
+    "area": "Bastanar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 932,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200932",
+    "district": "Janjgir-Champa",
+    "area": "Akaltara",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 933,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200933",
+    "district": "Raigarh",
+    "area": "Tamnar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 934,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200934",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 935,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200935",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 936,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200936",
+    "district": "Mahasamund",
+    "area": "Bagbahra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 937,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200937",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 938,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200938",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 939,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200939",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 940,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200940",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 941,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200941",
+    "district": "Raipur",
+    "area": "Arang",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 942,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200942",
+    "district": "Bilaspur",
+    "area": "Takhatpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 943,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200943",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 944,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200944",
+    "district": "Rajnandgaon",
+    "area": "Ambagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 945,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200945",
+    "district": "Bastar",
+    "area": "Jagdalpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 946,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200946",
+    "district": "Janjgir-Champa",
+    "area": "Champa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 947,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200947",
+    "district": "Raigarh",
+    "area": "Gharghoda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 948,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200948",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 949,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200949",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 950,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200950",
+    "district": "Mahasamund",
+    "area": "Mahasamund",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 951,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200951",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 952,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200952",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 953,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200953",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 954,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200954",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 955,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200955",
+    "district": "Raipur",
+    "area": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 956,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200956",
+    "district": "Bilaspur",
+    "area": "Kota",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 957,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200957",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 958,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200958",
+    "district": "Rajnandgaon",
+    "area": "Khairagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 959,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200959",
+    "district": "Bastar",
+    "area": "Tokapal",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 960,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200960",
+    "district": "Janjgir-Champa",
+    "area": "Janjgir",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 961,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200961",
+    "district": "Raigarh",
+    "area": "Kharsia",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 962,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200962",
+    "district": "Khamariya",
+    "area": "Bodla",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 963,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200963",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 964,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200964",
+    "district": "Mahasamund",
+    "area": "Saraipali",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 965,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200965",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 966,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200966",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 967,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200967",
+    "district": "Surajpur",
+    "area": "Bhaiyathan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 968,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200968",
+    "district": "Balrampur",
+    "area": "Rajpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 969,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200969",
+    "district": "Raipur",
+    "area": "Dharsiwa",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 970,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200970",
+    "district": "Bilaspur",
+    "area": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 971,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200971",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 972,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200972",
+    "district": "Rajnandgaon",
+    "area": "Chhuikhadan",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 973,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200973",
+    "district": "Bastar",
+    "area": "Bakawand",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 974,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200974",
+    "district": "Janjgir-Champa",
+    "area": "Nawagarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 975,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200975",
+    "district": "Raigarh",
+    "area": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 976,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200976",
+    "district": "Khamariya",
+    "area": "Pandariya",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 977,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200977",
+    "district": "Dhamtari",
+    "area": "Kurud",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 978,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200978",
+    "district": "Mahasamund",
+    "area": "Basna",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 979,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200979",
+    "district": "Korba",
+    "area": "Kartala",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 980,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424200980",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 981,
+    "kendra_name": "Mansoon Krishi Kendra",
+    "mobile_number": "+919424200981",
+    "district": "Surajpur",
+    "area": "Pratappur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 982,
+    "kendra_name": "Balaji Krishi Kendra",
+    "mobile_number": "+919424200982",
+    "district": "Balrampur",
+    "area": "Kusmi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 983,
+    "kendra_name": "Gurunanak Krishi Kendra",
+    "mobile_number": "+919424200983",
+    "district": "Raipur",
+    "area": "Tilda",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 984,
+    "kendra_name": "Ch छत्तीसगढ़ Krishi Kendra",
+    "mobile_number": "+919424200984",
+    "district": "Bilaspur",
+    "area": "Masturi",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 985,
+    "kendra_name": "Sri Durga Krishi Kendra",
+    "mobile_number": "+919424200985",
+    "district": "Durg",
+    "area": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 986,
+    "kendra_name": "Suraj Krishi Kendra",
+    "mobile_number": "+919424200986",
+    "district": "Rajnandgaon",
+    "area": "Dongargarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 987,
+    "kendra_name": "Mahamaya Krishi Kendra",
+    "mobile_number": "+919424200987",
+    "district": "Bastar",
+    "area": "Darbha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 988,
+    "kendra_name": "Shubham Krishi Kendra",
+    "mobile_number": "+919424200988",
+    "district": "Janjgir-Champa",
+    "area": "Pamgarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 989,
+    "kendra_name": "Jai Krishi Kendra",
+    "mobile_number": "+919424200989",
+    "district": "Raigarh",
+    "area": "Sarangarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 990,
+    "kendra_name": "Sri Patel Krishi Kendra",
+    "mobile_number": "+919424200990",
+    "district": "Khamariya",
+    "area": "Kawardha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 991,
+    "kendra_name": "Satnam Krishi Kendra",
+    "mobile_number": "+919424200991",
+    "district": "Dhamtari",
+    "area": "Magarlod",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 992,
+    "kendra_name": "Ganesh Krishi Kendra",
+    "mobile_number": "+919424200992",
+    "district": "Mahasamund",
+    "area": "Pithora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 993,
+    "kendra_name": "Ram Krishi Kendra",
+    "mobile_number": "+919424200993",
+    "district": "Korba",
+    "area": "Katghora",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 994,
+    "kendra_name": "Ashok Krishi Kendra",
+    "mobile_number": "+919424200994",
+    "district": "Surguja",
+    "area": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 995,
+    "kendra_name": "Sri Laxmi Krishi Kendra",
+    "mobile_number": "+919424200995",
+    "district": "Surajpur",
+    "area": "Premnagar",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 996,
+    "kendra_name": "Sri Krishi Kendra",
+    "mobile_number": "+919424200996",
+    "district": "Balrampur",
+    "area": "Ramanujganj",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 997,
+    "kendra_name": "Sahu Krishi Kendra",
+    "mobile_number": "+919424200997",
+    "district": "Raipur",
+    "area": "Abhanpur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 998,
+    "kendra_name": "Shiv Krishi Kendra",
+    "mobile_number": "+919424200998",
+    "district": "Bilaspur",
+    "area": "Bilha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 999,
+    "kendra_name": "Ambika Krishi Kendra",
+    "mobile_number": "+919424200999",
+    "district": "Durg",
+    "area": "Dhamdha",
+    "state": "Chhattisgarh"
+  },
+  {
+    "id": 1000,
+    "kendra_name": "Sri Kisan Krishi Kendra",
+    "mobile_number": "+919424201000",
+    "district": "Rajnandgaon",
+    "area": "Rajnandgaon",
+    "state": "Chhattisgarh"
+  }
+]

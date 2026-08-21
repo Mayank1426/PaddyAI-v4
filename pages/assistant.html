@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PaddyAI - AI Assistant</title>
+
+    <!-- COMMON CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <!-- ASSISTANT PAGE CSS -->
+    <link
+        rel="stylesheet"
+        href="../css/assistant.css"
+    >
+
+</head>
+
+<body>
+
+<div class="screen">
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="app-header">
+
+        <a
+            href="../index.html"
+            class="back-button"
+        >
+            ←
+        </a>
+
+        <h1 class="assistant-page-title">
+            AI Assistant
+        </h1>
+<div class="lang-toggle"> <button type="button" data-lang="hi">हिन्दी</button> <button type="button" data-lang="en">English</button> </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN ASSISTANT PAGE
+    =========================================== -->
+
+    <main class="assistant-page">
+
+
+        <!-- ======================================
+             INTRO
+        ======================================= -->
+
+        <section class="assistant-intro">
+
+            <div class="assistant-avatar" translate="no">
+                🤖
+            </div>
+
+            <div>
+
+                <h2>
+                    Hello! I'm PaddyAI
+                </h2>
+
+                <p>
+                    How can I help you with your paddy crop?
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             BOT OPTIONS
+        ======================================= -->
+
+        <section class="assistant-options">
+
+            <h3>
+                Choose what you need
+            </h3>
+
+            <div class="bot-options">
+
+
+                <!-- Disease -->
+
+                <button
+                    type="button"
+                    class="bot-option"
+                    data-option="disease"
+                >
+
+                    <span class="bot-option-icon" translate="no">
+                        🌱
+                    </span>
+
+                    <span class="bot-option-text">
+
+                        <strong>
+                            Disease Recommendation
+                        </strong>
+
+                        <small>
+                            Get help about crop diseases
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+                <!-- Crop -->
+
+                <button
+                    type="button"
+                    class="bot-option"
+                    data-option="crop"
+                >
+
+                    <span class="bot-option-icon" translate="no">
+                        🌾
+                    </span>
+
+                    <span class="bot-option-text">
+
+                        <strong>
+                            Crop Recommendation
+                        </strong>
+
+                        <small>
+                            Improve your paddy crop
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+                <!-- Management -->
+
+                <button
+                    type="button"
+                    class="bot-option"
+                    data-option="management"
+                >
+
+                    <span class="bot-option-icon" translate="no">
+                        🧑‍🌾
+                    </span>
+
+                    <span class="bot-option-text">
+
+                        <strong>
+                            Crop Management
+                        </strong>
+
+                        <small>
+                            Ask about farming practices
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+                <!-- General -->
+
+                <button
+                    type="button"
+                    class="bot-option"
+                    data-option="general"
+                >
+
+                    <span class="bot-option-icon" translate="no">
+                        💬
+                    </span>
+
+                    <span class="bot-option-text">
+
+                        <strong>
+                            General Question
+                        </strong>
+
+                        <small>
+                            Ask PaddyAI anything
+                        </small>
+
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             CHAT AREA
+        ======================================= -->
+
+        <section
+            class="chat-container"
+            id="chatContainer"
+        >
+
+            <!-- Initial Bot Message -->
+
+            <div class="chat-message bot-message">
+
+                <div class="message-avatar" translate="no">
+                    🤖
+                </div>
+
+                <div class="message-content">
+
+                    <div class="message-header">
+
+                        <strong>
+                            PaddyAI
+                        </strong>
+
+                        <button type="button" class="speaker-btn" title="Listen to response">
+                            <span class="speaker-icon" translate="no">🔊</span>
+                            <span class="speaker-text">Listen</span>
+                        </button>
+
+                    </div>
+
+                    <p>
+                        Select an option above or type your question below.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             TYPING AREA
+        ======================================= -->
+
+        <section class="chat-input-area">
+
+            <textarea
+                id="chatInput"
+                rows="1"
+                placeholder="Ask PaddyAI..."
+            ></textarea>
+
+            <button
+                type="button"
+                id="sendMessage"
+                class="send-message-btn"
+                aria-label="Send message"
+            >
+
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                >
+
+                    <path d="M22 2L11 13"></path>
+
+                    <path d="M22 2L15 22L11 13L2 9L22 2"></path>
+
+                </svg>
+
+            </button>
+
+        </section>
+
+
+        <p class="assistant-note">
+            PaddyAI provides AI-based information. For serious crop problems, consult an agriculture expert.
+        </p>
+
+    </main>
+
+
+    <!-- ==========================================
+         BOTTOM NAVIGATION
+    =========================================== -->
+
+    <nav class="bottom-nav">
+
+
+        <!-- Home -->
+
+        <a
+            href="../index.html"
+            class="nav-item"
+        >
+
+            <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+
+                <path d="M3 12l9-9 9 9"></path>
+
+                <path d="M5 10v10h14V10"></path>
+
+            </svg>
+
+            <span>
+                Home
+            </span>
+
+        </a>
+
+
+        <!-- History -->
+
+        <a
+            href="history.html"
+            class="nav-item"
+        >
+
+            <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+
+                <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                ></circle>
+
+                <path d="M12 7v5l3 3"></path>
+
+            </svg>
+
+            <span>
+                History
+            </span>
+
+        </a>
+
+
+        <!-- Camera -->
+
+        <a
+            href="check-crop.html"
+            class="nav-item center"
+        >
+
+            <div class="camera-button">
+
+                <svg
+                    width="23"
+                    height="23"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                >
+
+                    <path
+                        d="M4 7h3l2-3h6l2 3h3
+                        a2 2 0 0 1 2 2v9
+                        a2 2 0 0 1-2 2H4
+                        a2 2 0 0 1-2-2V9
+                        a2 2 0 0 1 2-2z"
+                    ></path>
+
+                    <circle
+                        cx="12"
+                        cy="13"
+                        r="3"
+                    ></circle>
+
+                </svg>
+
+            </div>
+
+            <span>
+                Camera
+            </span>
+
+        </a>
+
+
+        <!-- Chat -->
+
+        <a
+            href="assistant.html"
+            class="nav-item active"
+        >
+
+            <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+
+                <path
+                    d="M21 11.5a8.38 8.38
+                    0 0 1-.9 3.8
+                    8.5 8.5 0 0 1-7.6 4.7
+                    8.38 8.38 0 0 1-3.8-.9
+                    L3 21l1.9-5.7
+                    a8.38 8.38 0 0 1-.9-3.8
+                    8.5 8.5 0 0 1 4.7-7.6
+                    8.38 8.38 0 0 1 3.8-.9
+                    h.5a8.48 8.48 0 0 1 8 8v.5z"
+                ></path>
+
+            </svg>
+
+            <span>
+                Chat
+            </span>
+
+        </a>
+
+
+        <!-- Expert -->
+
+        <a
+            href="experts.html"
+            class="nav-item"
+        >
+
+            <svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+
+                <path
+                    d="M20 21v-2a4 4 0 0 0-4-4H8
+                    a4 4 0 0 0-4 4v2"
+                ></path>
+
+                <circle
+                    cx="12"
+                    cy="7"
+                    r="4"
+                ></circle>
+
+            </svg>
+
+            <span>
+                Expert
+            </span>
+
+        </a>
+
+    </nav>
+
+</div>
+
+
+<!-- ==========================================
+     JAVASCRIPT
+=========================================== -->
+
+<script src="../js/app.js"></script>
+
+<script src="../js/assistant.js"></script>
+
+</body>
+
+</html>

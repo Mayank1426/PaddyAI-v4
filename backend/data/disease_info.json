@@ -1,0 +1,106 @@
+{
+    "bacterial_leaf_blight": {
+
+        "name": "Bacterial Leaf Blight",
+
+        "cause": "Caused by Xanthomonas bacteria.",
+
+        "symptoms": [
+            "Yellowing of leaf edges",
+            "Leaves become dry",
+            "Long yellow lesions on leaves"
+        ],
+
+        "prevention": [
+            "Use disease free seeds",
+            "Avoid excessive nitrogen fertilizer",
+            "Maintain proper field drainage",
+            "Remove infected plant debris"
+        ],
+
+        "management": [
+            "Use recommended bactericide only after expert advice",
+            "Maintain balanced fertilizer application",
+            "Monitor field regularly"
+        ]
+
+    },
+
+
+    "blast": {
+
+        "name": "Rice Blast",
+
+        "cause": "Caused by Pyricularia oryzae fungal infection.",
+
+        "symptoms": [
+            "Diamond shaped spots on leaves",
+            "Leaf drying and gray centers in spots",
+            "Lesions on leaf sheath and neck rot"
+        ],
+
+        "prevention": [
+            "Use resistant paddy crop varieties",
+            "Avoid excessive nitrogen fertilizer application",
+            "Maintain proper plant spacing and weed control"
+        ],
+
+        "management": [
+            "Apply Tricyclazole or Edifenphos fungicide according to expert guidance",
+            "Keep water level consistent in field during early growth stages",
+            "Consult local agricultural expert for exact dosage"
+        ]
+
+    },
+
+    "brown_spot": {
+
+        "name": "Brown Spot",
+
+        "cause": "Caused by Bipolaris oryzae fungal pathogen, common in nutrient-deficient soils.",
+
+        "symptoms": [
+            "Oval or cylindrical brown spots on leaves",
+            "Yellow halo surrounding brown lesions",
+            "Discolored seeds and infected seedlings"
+        ],
+
+        "prevention": [
+            "Apply balanced fertilizer with Potash and Micronutrients (Zinc)",
+            "Use clean certified seeds",
+            "Maintain good field sanitation and crop rotation"
+        ],
+
+        "management": [
+            "Spray Mancozeb or Carbendazim fungicides if severe",
+            "Improve soil fertility through organic compost and potash",
+            "Ensure proper irrigation and field drainage"
+        ]
+
+    },
+
+    "normal": {
+
+        "name": "Healthy Paddy Leaf",
+
+        "cause": "No pathogen or disease detected.",
+
+        "symptoms": [
+            "Vibrant green leaf blade",
+            "Uniform leaf texture without spots",
+            "Strong healthy growth"
+        ],
+
+        "prevention": [
+            "Continue balanced NPK fertilization",
+            "Regular scouting for early pest or disease signs",
+            "Proper water management and weed control"
+        ],
+
+        "management": [
+            "Maintain regular field monitoring",
+            "Follow seasonal crop management guidelines"
+        ]
+
+    }
+}

@@ -1,0 +1,392 @@
+
+/* ==========================================
+   PADDYAI - EXPERT PAGE
+========================================== */
+
+.experts-page {
+    padding: 20px;
+    padding-bottom: 110px;
+}
+
+
+/* ==========================================
+   PAGE TITLE
+========================================== */
+
+.expert-page-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   INTRO
+========================================== */
+
+.experts-intro {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.experts-intro-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eef8ed;
+    border-radius: 14px;
+
+    font-size: 27px;
+}
+
+.experts-intro h2 {
+    margin: 0 0 5px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.experts-intro p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.7;
+}
+
+
+/* ==========================================
+   LOCATION CARD
+========================================== */
+
+.location-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 16px;
+    margin-bottom: 25px;
+
+    border-radius: 18px;
+
+    background: #f5faf4;
+    border: 1px solid #e3eee1;
+}
+
+.location-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    font-size: 22px;
+}
+
+.location-content {
+    flex: 1;
+}
+
+.location-content h3 {
+    margin: 0 0 4px;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.location-content p {
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.4;
+
+    opacity: 0.7;
+}
+
+
+/* ==========================================
+   FIND EXPERT BUTTON
+========================================== */
+
+.location-btn {
+    border: none;
+
+    padding: 10px 13px;
+
+    border-radius: 10px;
+
+    background: #2f7d32;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+.location-btn:hover {
+    opacity: 0.9;
+}
+
+.location-btn:active {
+    transform: scale(0.97);
+}
+
+
+/* ==========================================
+   NEARBY EXPERTS HEADER
+========================================== */
+
+.section-header {
+    margin-bottom: 14px;
+}
+
+.section-header h2 {
+    margin: 0 0 4px;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.section-header p {
+    margin: 0;
+
+    font-size: 12px;
+
+    opacity: 0.65;
+}
+
+
+/* ==========================================
+   EXPERT LIST
+========================================== */
+
+.expert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+
+/* ==========================================
+   EXPERT CARD
+========================================== */
+
+.expert-card {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e8e8e8;
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+
+/* ==========================================
+   EXPERT AVATAR
+========================================== */
+
+.expert-avatar {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eef7ec;
+
+    font-size: 23px;
+}
+
+
+/* ==========================================
+   EXPERT INFORMATION
+========================================== */
+
+.expert-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.expert-info h3 {
+    margin: 0 0 4px;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.expert-specialization {
+    margin: 0 0 5px;
+
+    font-size: 12px;
+
+    opacity: 0.7;
+}
+
+.expert-location {
+    margin: 0 0 5px;
+
+    font-size: 11px;
+
+    opacity: 0.65;
+}
+
+
+/* ==========================================
+   EXPERT STATUS
+========================================== */
+
+.expert-status {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.expert-status.available {
+    color: #2f7d32;
+}
+
+.expert-status.offline {
+    color: #888888;
+}
+
+
+/* ==========================================
+   CONTACT BUTTON
+========================================== */
+
+.expert-actions {
+    flex-shrink: 0;
+}
+
+.contact-btn {
+    border: none;
+
+    padding: 9px 12px;
+
+    border-radius: 9px;
+
+    background: #2f7d32;
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.contact-btn:hover {
+    opacity: 0.9;
+}
+
+.contact-btn:disabled {
+    background: #cccccc;
+    color: #ffffff;
+
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   INFORMATION NOTE
+========================================== */
+
+.expert-info-note {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-top: 20px;
+    padding: 13px;
+
+    border-radius: 13px;
+
+    background: #fafafa;
+
+    border: 1px solid #eeeeee;
+}
+
+.expert-info-note span {
+    font-size: 17px;
+}
+
+.expert-info-note p {
+    margin: 0;
+
+    font-size: 11px;
+    line-height: 1.5;
+
+    opacity: 0.65;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .experts-page {
+        padding: 16px;
+        padding-bottom: 105px;
+    }
+
+    .location-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .location-content {
+        min-width: calc(100% - 60px);
+    }
+
+    .location-btn {
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    .expert-card {
+        padding: 13px;
+    }
+
+    .expert-avatar {
+        width: 43px;
+        height: 43px;
+        font-size: 20px;
+    }
+
+    .expert-info h3 {
+        font-size: 14px;
+    }
+
+    .contact-btn {
+        padding: 8px 10px;
+    }
+}
+
