@@ -1,106 +1,233 @@
 {
     "bacterial_leaf_blight": {
-
         "name": "Bacterial Leaf Blight",
-
-        "cause": "Caused by Xanthomonas bacteria.",
-
+        "cause": "Caused by Xanthomonas oryzae pv. oryzae bacteria.",
         "symptoms": [
-            "Yellowing of leaf edges",
-            "Leaves become dry",
-            "Long yellow lesions on leaves"
+            "Water-soaked lesions along leaf margins",
+            "Yellowing and drying of leaf edges",
+            "Long yellow to whitish lesions extending along the leaf"
         ],
-
         "prevention": [
-            "Use disease free seeds",
+            "Use disease-free and certified seeds",
             "Avoid excessive nitrogen fertilizer",
             "Maintain proper field drainage",
-            "Remove infected plant debris"
+            "Remove infected plant debris",
+            "Use resistant rice varieties where available"
         ],
-
         "management": [
-            "Use recommended bactericide only after expert advice",
             "Maintain balanced fertilizer application",
-            "Monitor field regularly"
+            "Avoid unnecessary injury to plants",
+            "Monitor the field regularly for early symptoms",
+            "Use recommended disease management practices after expert advice"
         ]
-
-    },
-
-
-    "blast": {
-
-        "name": "Rice Blast",
-
-        "cause": "Caused by Pyricularia oryzae fungal infection.",
-
-        "symptoms": [
-            "Diamond shaped spots on leaves",
-            "Leaf drying and gray centers in spots",
-            "Lesions on leaf sheath and neck rot"
-        ],
-
-        "prevention": [
-            "Use resistant paddy crop varieties",
-            "Avoid excessive nitrogen fertilizer application",
-            "Maintain proper plant spacing and weed control"
-        ],
-
-        "management": [
-            "Apply Tricyclazole or Edifenphos fungicide according to expert guidance",
-            "Keep water level consistent in field during early growth stages",
-            "Consult local agricultural expert for exact dosage"
-        ]
-
     },
 
     "brown_spot": {
-
         "name": "Brown Spot",
-
-        "cause": "Caused by Bipolaris oryzae fungal pathogen, common in nutrient-deficient soils.",
-
+        "cause": "Caused by Bipolaris oryzae, a fungal pathogen that is often associated with nutrient-stressed rice plants.",
         "symptoms": [
-            "Oval or cylindrical brown spots on leaves",
-            "Yellow halo surrounding brown lesions",
-            "Discolored seeds and infected seedlings"
+            "Oval or circular brown spots on leaves",
+            "Brown lesions may have a yellow halo",
+            "Severe infection can cause extensive leaf drying",
+            "Discolored or spotted grains may occur"
         ],
-
         "prevention": [
-            "Apply balanced fertilizer with Potash and Micronutrients (Zinc)",
-            "Use clean certified seeds",
-            "Maintain good field sanitation and crop rotation"
+            "Use clean and certified seeds",
+            "Maintain balanced soil fertility",
+            "Provide adequate potassium and micronutrients such as zinc",
+            "Maintain good field sanitation",
+            "Avoid prolonged nutrient deficiency"
         ],
-
         "management": [
-            "Spray Mancozeb or Carbendazim fungicides if severe",
-            "Improve soil fertility through organic compost and potash",
-            "Ensure proper irrigation and field drainage"
+            "Improve soil fertility and plant nutrition",
+            "Maintain proper irrigation and drainage",
+            "Use recommended fungicides when disease severity is high",
+            "Monitor the crop regularly"
         ]
+    },
 
+    "healthy": {
+        "name": "Healthy Paddy Leaf",
+        "cause": "No visible symptoms of the target diseases were detected.",
+        "symptoms": [
+            "Uniform green leaf color",
+            "No characteristic disease spots or lesions",
+            "Healthy leaf texture",
+            "Normal plant growth"
+        ],
+        "prevention": [
+            "Continue balanced NPK fertilization",
+            "Use healthy and certified seeds",
+            "Maintain proper irrigation and drainage",
+            "Regularly monitor the crop for early disease symptoms",
+            "Maintain proper weed and field management"
+        ],
+        "management": [
+            "Continue regular field monitoring",
+            "Maintain balanced nutrition and water management",
+            "Follow recommended seasonal crop management practices"
+        ]
     },
 
     "normal": {
-
         "name": "Healthy Paddy Leaf",
-
-        "cause": "No pathogen or disease detected.",
-
+        "cause": "No visible symptoms of the target diseases were detected.",
         "symptoms": [
-            "Vibrant green leaf blade",
-            "Uniform leaf texture without spots",
-            "Strong healthy growth"
+            "Uniform green leaf color",
+            "No characteristic disease spots or lesions",
+            "Healthy leaf texture",
+            "Normal plant growth"
         ],
-
         "prevention": [
             "Continue balanced NPK fertilization",
-            "Regular scouting for early pest or disease signs",
-            "Proper water management and weed control"
+            "Use healthy and certified seeds",
+            "Maintain proper irrigation and drainage",
+            "Regularly monitor the crop for early disease symptoms",
+            "Maintain proper weed and field management"
         ],
-
         "management": [
-            "Maintain regular field monitoring",
-            "Follow seasonal crop management guidelines"
+            "Continue regular field monitoring",
+            "Maintain balanced nutrition and water management",
+            "Follow recommended seasonal crop management practices"
         ]
+    },
 
+    "leaf_blast": {
+        "name": "Leaf Blast",
+        "cause": "Caused by the fungus Magnaporthe oryzae, also known as Pyricularia oryzae.",
+        "symptoms": [
+            "Spindle or diamond-shaped lesions on leaves",
+            "Lesions usually have gray or whitish centers",
+            "Brown or reddish-brown margins around lesions",
+            "Severe infection can cause leaf drying"
+        ],
+        "prevention": [
+            "Use resistant rice varieties where available",
+            "Avoid excessive nitrogen fertilizer",
+            "Maintain proper plant spacing",
+            "Maintain good field sanitation",
+            "Control weeds that may harbor the pathogen"
+        ],
+        "management": [
+            "Monitor the crop regularly for early symptoms",
+            "Maintain balanced nitrogen application",
+            "Use recommended fungicides according to local agricultural guidance",
+            "Follow the recommended dosage and application timing",
+            "Consult a local agricultural expert for severe infection"
+        ]
+    },
+
+    "blast": {
+        "name": "Leaf Blast",
+        "cause": "Caused by the fungus Magnaporthe oryzae, also known as Pyricularia oryzae.",
+        "symptoms": [
+            "Spindle or diamond-shaped lesions on leaves",
+            "Lesions usually have gray or whitish centers",
+            "Brown or reddish-brown margins around lesions",
+            "Severe infection can cause leaf drying"
+        ],
+        "prevention": [
+            "Use resistant rice varieties where available",
+            "Avoid excessive nitrogen fertilizer",
+            "Maintain proper plant spacing",
+            "Maintain good field sanitation",
+            "Control weeds that may harbor the pathogen"
+        ],
+        "management": [
+            "Monitor the crop regularly for early symptoms",
+            "Maintain balanced nitrogen application",
+            "Use recommended fungicides according to local agricultural guidance",
+            "Follow the recommended dosage and application timing",
+            "Consult a local agricultural expert for severe infection"
+        ]
+    },
+
+    "leaf_scald": {
+        "name": "Leaf Scald",
+        "cause": "Caused by the fungus Microdochium oryzae, formerly known as Rhynchosporium oryzae.",
+        "symptoms": [
+            "Large irregular lesions on rice leaves",
+            "Lesions often begin near the leaf tip or margins",
+            "Greenish-gray to brown lesions with darker margins",
+            "Severely infected leaves may dry and appear scorched"
+        ],
+        "prevention": [
+            "Use healthy and disease-free seeds",
+            "Maintain proper plant spacing",
+            "Avoid excessive nitrogen fertilization",
+            "Maintain good field sanitation",
+            "Remove heavily infected plant debris where practical"
+        ],
+        "management": [
+            "Monitor the crop regularly",
+            "Maintain balanced fertilizer application",
+            "Avoid excessive moisture and improve field drainage where required",
+            "Use recommended fungicides when necessary under expert guidance"
+        ]
+    },
+
+    "narrow_brown_spot": {
+        "name": "Narrow Brown Spot",
+        "cause": "Caused by the fungus Cercospora janseana.",
+        "symptoms": [
+            "Narrow, elongated brown lesions on rice leaves",
+            "Lesions are usually parallel to the leaf veins",
+            "Multiple lesions may occur across the leaf surface",
+            "Severe infection can reduce photosynthetic leaf area"
+        ],
+        "prevention": [
+            "Use healthy and certified seeds",
+            "Maintain balanced fertilizer application",
+            "Avoid excessive nitrogen fertilization",
+            "Maintain proper field sanitation",
+            "Use resistant or tolerant varieties where available"
+        ],
+        "management": [
+            "Monitor the crop regularly",
+            "Maintain balanced plant nutrition",
+            "Remove or manage infected crop residues where practical",
+            "Use recommended fungicides when disease severity warrants treatment",
+            "Consult an agricultural expert for appropriate fungicide selection and dosage"
+        ]
+    },
+
+    "bacterial_leaf_streak": {
+        "name": "Bacterial Leaf Streak",
+        "cause": "Caused by Xanthomonas oryzae pv. oryzicola bacteria.",
+        "symptoms": [
+            "Narrow, translucent, water-soaked streaks between leaf veins",
+            "Streaks turn yellowish to brownish as infection progresses",
+            "Small yellow bacterial droplets may form on streaks in high humidity"
+        ],
+        "prevention": [
+            "Use disease-free certified seeds",
+            "Avoid excessive nitrogen application",
+            "Maintain proper field drainage and plant spacing"
+        ],
+        "management": [
+            "Apply balanced fertilizers",
+            "Avoid plant damage during weeding or field operations",
+            "Monitor field regularly and consult extension services for bactericide recommendations"
+        ]
+    },
+
+    "tungro": {
+        "name": "Rice Tungro Disease",
+        "cause": "Caused by a combination of Rice Tungro Bacilliform Virus (RTBV) and Rice Tungro Spherical Virus (RTSV), transmitted by green leafhoppers.",
+        "symptoms": [
+            "Stunted plant growth and reduced tillering",
+            "Yellow or orange-yellow discoloration of leaves starting from tips",
+            "Delayed flowering and small, unfilled panicles"
+        ],
+        "prevention": [
+            "Use resistant rice varieties",
+            "Practice synchronous planting within the farming area",
+            "Control green leafhopper vectors in early growth stages"
+        ],
+        "management": [
+            "Remove and destroy infected stubble and plant debris",
+            "Apply vector control measures early if leafhopper populations rise",
+            "Seek agricultural expert assistance for community pest management"
+        ]
     }
 }
