@@ -132,6 +132,17 @@ def health_check():
         "version": "1.0.0"
     })
 
+@app.route("/uploads/<filename>", methods=["GET"])
+def serve_upload(filename):
+    return send_from_directory(app.config["UPLOAD_FOLDER"], filename)
+
+@app.route("/<path:path>", methods=["GET"])
+def serve_static_files(path):
+    target_file = os.path.join(PROJECT_ROOT, path)
+    if os.path.isfile(target_file):
+        return send_from_directory(PROJECT_ROOT, path)
+    return send_from_directory(PROJECT_ROOT, "index.html")
+
 # =====================================================
 # CROP DISEASE PREDICTION ENDPOINT
 # =====================================================
@@ -721,5 +732,6 @@ def delete_history_item(scan_id):
 # SERVER INITIALIZATION
 # =====================================================
 if __name__ == "__main__":
-    print("Starting PaddyAI Flask Server on http://127.0.0.1:5000 ...")
-    app.run(host="127.0.0.1", port=5000, debug=False)
+    port = int(os.environ.get("PORT", 5000))
+    print(f"Starting PaddyAI Flask Server on port {port} ...")
+    app.run(host="0.0.0.0", port=port) 
