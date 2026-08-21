@@ -1,4 +1,6 @@
 import os
+os.environ["TF_USE_LEGACY_KERAS"] = "1"
+
 import uuid
 import numpy as np
 import tensorflow as tf
@@ -13,8 +15,27 @@ MODEL_PATH = os.path.join(
     "final_paddy_model.keras"
 )
 
-# Load trained Keras model
-model = tf.keras.models.load_model(MODEL_PATH)
+# Robust Keras 2 / Keras 3 compatibility model loader
+try:
+    model = tf.keras.models.load_model(MODEL_PATH, compile=False)
+except Exception as e:
+    print(f"Standard Keras load_model notice ({e}), trying custom GlorotUniform object handling...")
+    try:
+        from keras.initializers import GlorotUniform
+        class SafeGlorotUniform(GlorotUniform):
+            def __init__(self, *args, **kwargs):
+                kwargs.pop("input_axes", None)
+                super().__init__(*args, **kwargs)
+
+        model = tf.keras.models.load_model(
+            MODEL_PATH,
+            compile=False,
+            custom_objects={"GlorotUniform": SafeGlorotUniform}
+        )
+    except Exception as e2:
+        print(f"Fallback custom object load_model notice: {e2}")
+        import tf_keras as legacy_keras
+        model = legacy_keras.models.load_model(MODEL_PATH, compile=False)
 
 # Supported Paddy Disease Classes (6 output units)
 CLASS_NAMES = [
