@@ -47,7 +47,7 @@
 
     "healthy": {
         "name": "Healthy Paddy Leaf",
-        "cause": "No visible symptoms of the target diseases were detected.",
+        "cause": "No visible symptoms of target diseases detected. Leaf shows robust physiological health.",
         "symptoms": [
             "Uniform green leaf color",
             "No characteristic disease spots or lesions",
@@ -69,7 +69,7 @@
 
     "normal": {
         "name": "Healthy Paddy Leaf",
-        "cause": "No visible symptoms of the target diseases were detected.",
+        "cause": "No visible symptoms of target diseases detected. Leaf shows robust physiological health.",
         "symptoms": [
             "Uniform green leaf color",
             "No characteristic disease spots or lesions",
@@ -178,6 +178,49 @@
             "Maintain balanced plant nutrition",
             "Manage infected crop residues",
             "Use recommended fungicides when necessary under expert guidance"
+        ]
+    },
+
+    "tungro": {
+        "name": "Rice Tungro Disease",
+        "cause": "Caused by Rice Tungro Bacilliform Virus (RTBV) and Rice Tungro Spherical Virus (RTSV), transmitted primarily by green leafhoppers.",
+        "symptoms": [
+            "Stunted plant growth and marked reduction in tillers",
+            "Yellow or orange-yellow discoloration starting from leaf tips",
+            "Mottled appearance on young leaves and rusty spots on older leaves",
+            "Delayed flowering and partially filled or empty panicles"
+        ],
+        "prevention": [
+            "Use resistant or tolerant rice varieties",
+            "Practice synchronous planting across neighboring fields",
+            "Plow under infected stubble immediately after harvest",
+            "Monitor green leafhopper vector populations in early crop stages"
+        ],
+        "management": [
+            "Remove and rogue infected plants during early growth",
+            "Apply recommended vector control measures when leafhopper thresholds are crossed",
+            "Maintain balanced field nutrition to support plant vigor",
+            "Consult local agricultural extension officers for community vector management"
+        ]
+    },
+
+    "bacterial_leaf_streak": {
+        "name": "Bacterial Leaf Streak",
+        "cause": "Caused by Xanthomonas oryzae pv. oryzicola bacteria.",
+        "symptoms": [
+            "Narrow, translucent, water-soaked streaks between leaf veins",
+            "Streaks turn yellowish-brown to dark brown as lesions age",
+            "Small yellow bacterial ooze droplets form on leaves during moist conditions"
+        ],
+        "prevention": [
+            "Use certified disease-free seeds",
+            "Avoid excessive nitrogen fertilizer application",
+            "Ensure proper field drainage and crop rotation"
+        ],
+        "management": [
+            "Maintain balanced fertilizer management",
+            "Avoid mechanical damage to crops during field operations",
+            "Consult local agricultural extension experts for bactericide advice"
         ]
     }
 }
